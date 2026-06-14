@@ -29,6 +29,10 @@ go.work.sum
 
 #storage
 storage
+
+#config
+/config 
+
 # Editor/IDE
 # .idea/
 # .vscode/
