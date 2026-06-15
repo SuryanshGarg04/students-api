@@ -9,7 +9,7 @@ import (
 )
 
 type HttpServer struct {
-	Addr string `yaml:"address"`
+	Addr string `yaml:"Addr"`
 }
 
 type Config struct {
